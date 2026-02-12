@@ -1,0 +1,55 @@
+name: Tests
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.10', '3.11', '3.12']
+
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python ${{ matrix.python-version }}
+      uses: actions/setup-python@v4
+      with:
+        python-version: ${{ matrix.python-version }}
+    
+    - name: Display Python version
+      run: python -c "import sys; print(sys.version)"
+    
+    - name: Run Phase 1 Tests
+      run: python test_engine.py
+    
+    - name: Run Phase 2 Tests
+      run: python test_phase2.py
+    
+    - name: Test Phase 1 Demo
+      run: python main.py run
+      timeout-minutes: 2
+    
+    - name: Verify Determinism
+      run: python main.py test-determinism
+      timeout-minutes: 2
+
+  coverage:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+    
+    - name: Run All Tests
+      run: |
+        python test_engine.py
+        python test_phase2.py
+        echo "✅ All tests completed successfully"
