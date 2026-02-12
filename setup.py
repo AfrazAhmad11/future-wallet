@@ -17,11 +17,11 @@ setup(
     description="Deterministic Financial Simulation Engine for DATAFEST'26",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/YOUR_USERNAME/future-wallet",
+    url="https://github.com/AfrazAhmad11/future-wallet",
     project_urls={
-        "Bug Reports": "https://github.com/YOUR_USERNAME/future-wallet/issues",
-        "Source": "https://github.com/YOUR_USERNAME/future-wallet",
-        "Documentation": "https://github.com/YOUR_USERNAME/future-wallet#readme",
+        "Bug Reports": "https://github.com/AfrazAhmad11/future-wallet/issues",
+        "Source": "https://github.com/AfrazAhmad11/future-wallet",
+        "Documentation": "https://github.com/AfrazAhmad11/future-wallet#readme",
     },
     packages=find_packages(exclude=["tests", "tests.*"]),
     py_modules=[
@@ -30,10 +30,12 @@ setup(
         "simulation_engine_v2",
         "dag_resolver",
         "environmental_engine",
+        "vibe_calculator",
         "main",
         "demo_phase2",
         "test_engine",
         "test_phase2",
+        "test_phase3",
     ],
     classifiers=[
         "Development Status :: 4 - Beta",
@@ -60,12 +62,19 @@ setup(
             "black>=23.7.0",
             "flake8>=6.1.0",
         ],
+        "gui": [
+            "streamlit>=1.28.0",
+            "plotly>=5.17.0",
+            "matplotlib>=3.7.0",
+            "reportlab>=4.0.0",
+        ],
     },
     entry_points={
         "console_scripts": [
             "future-wallet=main:main",
             "future-wallet-demo=demo_phase2:run_comprehensive_demo",
             "future-wallet-test=test_engine:run_all_tests",
+            "future-wallet-gui=gui.streamlit_dashboard:main",
         ],
     },
     keywords=[

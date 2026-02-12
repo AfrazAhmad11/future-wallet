@@ -1,240 +1,176 @@
 """
 Future Wallet - Vibe Calculator
-Calculates Financial Vibe score (0-100) and Pet State from Phase 1 metrics.
-Formula: Vibe = 30% × Shock_Score + 40% × Liquidity_Score + 30% × Recovery_Score
+Calculates the financial health "vibe" state for Pet State visualization.
 """
 
 from decimal import Decimal
-from typing import Dict, List
-from enum import Enum
-
-from simulation_state import SimulationState, AssetType
+from typing import Tuple
+from simulation_state import SimulationState
 
 
-class PetState(Enum):
-    """Pet emotional states based on financial health."""
-    THRIVING = "thriving"      # 85-100: Excellent financial health 🌟
-    HAPPY = "happy"            # 70-84: Good financial health 😊
-    CONTENT = "content"        # 55-69: Stable financial health 😌
-    ANXIOUS = "anxious"        # 40-54: Concerning financial health 😰
-    STRESSED = "stressed"      # 25-39: Poor financial health 😫
-    CRITICAL = "critical"      # 0-24: Crisis financial health 🆘
+class VibeState:
+    """Financial health vibe states for Pet State UI."""
+    
+    THRIVING = "thriving"      # 🌟
+    CONTENT = "content"        # 😊
+    STABLE = "stable"          # 😌
+    STRESSED = "stressed"      # 😰
+    PANIC = "panic"            # 😫
+    CRITICAL = "critical"      # 🆘
 
 
-class VibeCalculator:
+def calculate_vibe(state: SimulationState) -> Tuple[str, str, float]:
     """
-    Calculates Financial Vibe score and Pet State.
+    Calculate financial vibe based on current simulation state.
     
-    Formula:
-    Vibe = 30% × Shock_Score + 40% × Liquidity_Score + 30% × Recovery_Score
-    
-    Where:
-    - Shock_Score: Inverse of shock clustering (fewer shocks = higher score)
-    - Liquidity_Score: Ratio of liquid assets to total net worth
-    - Recovery_Score: Normalized recovery slope (positive recovery = higher score)
+    Args:
+        state: Current simulation state
+        
+    Returns:
+        Tuple of (vibe_state, emoji, score)
+        - vibe_state: One of VibeState constants
+        - emoji: Corresponding emoji
+        - score: Numerical score 0-100
     """
+    # Calculate key metrics
+    net_worth = state.get_total_net_worth()
+    usd_balance = state.balances.get("USD", Decimal("0"))
+    credit_score = state.credit_score.score
     
-    # Component weights (must sum to 1.0)
-    WEIGHT_SHOCK_CLUSTERING = Decimal("0.30")
-    WEIGHT_LIQUIDITY = Decimal("0.40")
-    WEIGHT_RECOVERY_SLOPE = Decimal("0.30")
+    # Get recovery slope and shock cluster score
+    recovery_slope = state.metrics.recovery_slope
+    shock_cluster = state.metrics.shock_cluster_score
     
-    # Normalization parameters
-    MAX_SHOCK_CLUSTERING = Decimal("0.1")  # 10% of days with shocks = very volatile
-    MAX_RECOVERY_SLOPE = Decimal("100")    # Reasonable daily recovery range: [-100, +100]
+    # Calculate liquidity ratio (cash / monthly expenses estimate)
+    # Assume $2000 monthly expenses as baseline if not tracked
+    monthly_expenses = Decimal("2000")
+    liquidity_ratio = float(usd_balance / monthly_expenses) if monthly_expenses > 0 else 0
     
-    def __init__(self):
-        """Initialize vibe calculator."""
-        self.vibe_history: List[Decimal] = []
-        self.pet_state_history: List[PetState] = []
+    # Calculate vibe score (0-100)
+    score = 0.0
     
-    def calculate_vibe_score(self, state: SimulationState) -> Decimal:
-        """
-        Calculate Financial Vibe score (0-100).
-        
-        Args:
-            state: Current simulation state
-            
-        Returns:
-            Vibe score in range [0, 100]
-        """
-        # Component 1: Shock Clustering Score (inverse - fewer shocks = higher score)
-        shock_score = self._calculate_shock_score(state)
-        
-        # Component 2: Liquidity Ratio Score
-        liquidity_score = self._calculate_liquidity_score(state)
-        
-        # Component 3: Recovery Slope Score
-        recovery_score = self._calculate_recovery_score(state)
-        
-        # Weighted combination
-        vibe_score = (
-            self.WEIGHT_SHOCK_CLUSTERING * shock_score +
-            self.WEIGHT_LIQUIDITY * liquidity_score +
-            self.WEIGHT_RECOVERY_SLOPE * recovery_score
-        )
-        
-        # Ensure bounds [0, 100]
-        vibe_score = max(Decimal("0"), min(Decimal("100"), vibe_score))
-        
-        self.vibe_history.append(vibe_score)
-        return vibe_score
+    # Net worth component (40 points max)
+    if net_worth > Decimal("100000"):
+        score += 40
+    elif net_worth > Decimal("50000"):
+        score += 30
+    elif net_worth > Decimal("20000"):
+        score += 20
+    elif net_worth > Decimal("0"):
+        score += 10
+    else:
+        score += 0  # Negative net worth
     
-    def _calculate_shock_score(self, state: SimulationState) -> Decimal:
-        """
-        Calculate shock clustering component score.
-        
-        Logic: Fewer shocks = higher score
-        - 0 shocks = 100 points
-        - Max clustering (10% of days) = 0 points
-        """
-        shock_cluster_raw = state.shock_clustering.get_cluster_score()
-        
-        # Normalize: inverse relationship
-        if shock_cluster_raw >= self.MAX_SHOCK_CLUSTERING:
-            return Decimal("0")
-        
-        shock_score = Decimal("100") * (Decimal("1") - (shock_cluster_raw / self.MAX_SHOCK_CLUSTERING))
-        return max(Decimal("0"), min(Decimal("100"), shock_score))
+    # Liquidity component (25 points max)
+    if liquidity_ratio >= 6:  # 6+ months runway
+        score += 25
+    elif liquidity_ratio >= 3:  # 3-6 months
+        score += 20
+    elif liquidity_ratio >= 1:  # 1-3 months
+        score += 15
+    elif liquidity_ratio >= 0.5:  # 2 weeks
+        score += 10
+    elif liquidity_ratio >= 0:  # Positive but low
+        score += 5
+    else:  # Negative balance
+        score += 0
     
-    def _calculate_liquidity_score(self, state: SimulationState) -> Decimal:
-        """
-        Calculate liquidity ratio component score.
-        
-        Logic: Higher liquidity = higher score
-        - 100% liquid = 100 points
-        - 0% liquid = 0 points
-        """
-        liquidity_ratio = self._calculate_liquidity_ratio(state)
-        
-        # Direct mapping: liquidity ratio to score
-        liquidity_score = liquidity_ratio * Decimal("100")
-        return min(Decimal("100"), liquidity_score)
+    # Credit score component (20 points max)
+    credit_normalized = float(credit_score - Decimal("300")) / 550  # Normalize 300-850 to 0-1
+    score += credit_normalized * 20
     
-    def _calculate_recovery_score(self, state: SimulationState) -> Decimal:
-        """
-        Calculate recovery slope component score.
-        
-        Logic: Positive recovery = higher score
-        - Max positive slope (+100/day) = 100 points
-        - Zero slope = 50 points
-        - Max negative slope (-100/day) = 0 points
-        """
-        recovery_slope = state.recovery_metrics.get_slope()
-        
-        # Normalize to [0, 100] range
-        # Assume slope range of [-100, +100]
-        normalized = (recovery_slope + self.MAX_RECOVERY_SLOPE) / (Decimal("2") * self.MAX_RECOVERY_SLOPE)
-        recovery_score = normalized * Decimal("100")
-        
-        return max(Decimal("0"), min(Decimal("100"), recovery_score))
+    # Recovery trend component (10 points max)
+    if recovery_slope > Decimal("5"):
+        score += 10
+    elif recovery_slope > Decimal("0"):
+        score += 5
+    elif recovery_slope > Decimal("-5"):
+        score += 2
+    else:
+        score += 0
     
-    def _calculate_liquidity_ratio(self, state: SimulationState) -> Decimal:
-        """
-        Calculate ratio of liquid assets to total net worth.
-        
-        Returns:
-            Liquidity ratio in range [0, 1]
-        """
-        total_net_worth = state.get_total_net_worth()
-        
-        if total_net_worth <= 0:
-            return Decimal("0")  # Edge case: negative or zero net worth
-        
-        # Liquid assets = cash + liquid asset types
-        liquid_value = state.get_balance("USD")  # Cash balance
-        
-        for asset in state.assets.values():
-            if asset.asset_type == AssetType.LIQUID:
-                liquid_value += asset.value
-        
-        liquidity_ratio = liquid_value / total_net_worth
-        return min(Decimal("1"), liquidity_ratio)  # Cap at 100%
+    # Shock cluster penalty (5 points max penalty)
+    if shock_cluster > Decimal("5"):
+        score -= 5
+    elif shock_cluster > Decimal("2"):
+        score -= 2
     
-    def get_pet_state(self, vibe_score: Decimal) -> PetState:
-        """
-        Map vibe score to pet emotional state.
-        
-        Args:
-            vibe_score: Financial vibe score (0-100)
-            
-        Returns:
-            PetState enum value
-        """
-        if vibe_score >= Decimal("85"):
-            pet_state = PetState.THRIVING
-        elif vibe_score >= Decimal("70"):
-            pet_state = PetState.HAPPY
-        elif vibe_score >= Decimal("55"):
-            pet_state = PetState.CONTENT
-        elif vibe_score >= Decimal("40"):
-            pet_state = PetState.ANXIOUS
-        elif vibe_score >= Decimal("25"):
-            pet_state = PetState.STRESSED
-        else:
-            pet_state = PetState.CRITICAL
-        
-        self.pet_state_history.append(pet_state)
-        return pet_state
+    # Ensure score is in bounds
+    score = max(0, min(100, score))
     
-    def get_pet_message(self, pet_state: PetState) -> str:
-        """Get friendly message for pet state."""
-        messages = {
-            PetState.THRIVING: "🌟 Your pet is dancing with joy! Financial health is excellent!",
-            PetState.HAPPY: "😊 Your pet is wagging its tail happily. Things are looking good!",
-            PetState.CONTENT: "😌 Your pet is relaxed and comfortable. Finances are stable.",
-            PetState.ANXIOUS: "😰 Your pet looks worried... Financial health needs attention.",
-            PetState.STRESSED: "😫 Your pet is pacing nervously. Financial situation is concerning.",
-            PetState.CRITICAL: "🆘 Your pet needs immediate help! Financial crisis detected!"
-        }
-        return messages[pet_state]
+    # Determine vibe state based on score
+    if score >= 85:
+        return VibeState.THRIVING, "🌟", score
+    elif score >= 70:
+        return VibeState.CONTENT, "😊", score
+    elif score >= 50:
+        return VibeState.STABLE, "😌", score
+    elif score >= 35:
+        return VibeState.STRESSED, "😰", score
+    elif score >= 20:
+        return VibeState.PANIC, "😫", score
+    else:
+        return VibeState.CRITICAL, "🆘", score
+
+
+def get_vibe_color(vibe_state: str) -> str:
+    """
+    Get the color associated with a vibe state.
     
-    def get_component_breakdown(self, state: SimulationState) -> Dict[str, Decimal]:
-        """
-        Get detailed breakdown of vibe score components.
+    Args:
+        vibe_state: One of VibeState constants
         
-        Args:
-            state: Current simulation state
-            
-        Returns:
-            Dictionary with component scores and raw metrics
-        """
-        shock_cluster_raw = state.shock_clustering.get_cluster_score()
-        liquidity_ratio = self._calculate_liquidity_ratio(state)
-        recovery_slope = state.recovery_metrics.get_slope()
-        
-        shock_score = self._calculate_shock_score(state)
-        liquidity_score = self._calculate_liquidity_score(state)
-        recovery_score = self._calculate_recovery_score(state)
-        
-        vibe_score = self.calculate_vibe_score(state)
-        
-        return {
-            # Raw metrics
-            'shock_clustering_raw': shock_cluster_raw,
-            'liquidity_ratio': liquidity_ratio,
-            'recovery_slope': recovery_slope,
-            
-            # Component scores
-            'shock_score': shock_score,
-            'liquidity_score': liquidity_score,
-            'recovery_score': recovery_score,
-            
-            # Final score
-            'vibe_score': vibe_score
-        }
+    Returns:
+        Hex color code
+    """
+    colors = {
+        VibeState.THRIVING: "#00ff88",   # Bright green
+        VibeState.CONTENT: "#88ff44",    # Light green
+        VibeState.STABLE: "#ffdd44",     # Yellow
+        VibeState.STRESSED: "#ffaa44",   # Orange
+        VibeState.PANIC: "#ff6644",      # Red-orange
+        VibeState.CRITICAL: "#ff0044",   # Bright red
+    }
+    return colors.get(vibe_state, "#888888")
+
+
+def get_vibe_message(vibe_state: str) -> str:
+    """
+    Get a descriptive message for a vibe state.
     
-    def to_dict(self) -> Dict[str, any]:
-        """Serialize calculator state to dictionary."""
-        return {
-            'vibe_history': [str(v) for v in self.vibe_history],
-            'pet_state_history': [ps.value for ps in self.pet_state_history]
-        }
+    Args:
+        vibe_state: One of VibeState constants
+        
+    Returns:
+        Human-readable message
+    """
+    messages = {
+        VibeState.THRIVING: "Financial health is excellent! Strong net worth, good liquidity, and positive trends.",
+        VibeState.CONTENT: "Finances are in good shape. Comfortable runway and solid credit.",
+        VibeState.STABLE: "Financially stable with room for improvement. Monitor spending and savings.",
+        VibeState.STRESSED: "Financial pressure detected. Low liquidity or recent shocks. Plan carefully.",
+        VibeState.PANIC: "Critical financial stress! Immediate action needed. Consider liquidation or income boost.",
+        VibeState.CRITICAL: "Severe financial crisis! Negative balance or depleted reserves. Emergency measures required.",
+    }
+    return messages.get(vibe_state, "Unknown state")
+
+
+def get_vibe_recommendation(vibe_state: str) -> str:
+    """
+    Get actionable recommendations based on vibe state.
     
-    @classmethod
-    def from_dict(cls, data: Dict[str, any]) -> "VibeCalculator":
-        """Deserialize calculator from dictionary."""
-        calc = cls()
-        calc.vibe_history = [Decimal(v) for v in data['vibe_history']]
-        calc.pet_state_history = [PetState(ps) for ps in data['pet_state_history']]
-        return calc
+    Args:
+        vibe_state: One of VibeState constants
+        
+    Returns:
+        Recommendation text
+    """
+    recommendations = {
+        VibeState.THRIVING: "Keep up the great work! Consider increasing investments or charitable giving.",
+        VibeState.CONTENT: "Maintain current trajectory. Build emergency fund to 6+ months if not already there.",
+        VibeState.STABLE: "Focus on building reserves. Reduce discretionary spending and increase savings rate.",
+        VibeState.STRESSED: "Urgent: Cut non-essential expenses. Avoid new debt. Look for additional income sources.",
+        VibeState.PANIC: "Emergency mode: Liquidate non-essential assets. Negotiate payment plans. Seek financial counseling.",
+        VibeState.CRITICAL: "Crisis intervention needed: Contact creditors immediately. Consider bankruptcy consultation if debt is overwhelming.",
+    }
+    return recommendations.get(vibe_state, "Consult a financial advisor")

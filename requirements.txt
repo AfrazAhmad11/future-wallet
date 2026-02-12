@@ -1,9 +1,9 @@
 # Future Wallet - Requirements
 # Python 3.10+ required
 
-# Runtime Dependencies
+# Core Runtime Dependencies
 # ====================
-# No external dependencies!
+# No external dependencies for core engine!
 # All functionality uses Python standard library:
 # - decimal (for precise financial calculations)
 # - dataclasses (for structured data)
@@ -13,6 +13,15 @@
 # - random (for deterministic randomness)
 # - enum (for constants)
 # - copy (for deep copying)
+
+# GUI Dependencies (optional)
+# ===========================
+# Install with: pip install future-wallet[gui]
+# Required for interactive Streamlit dashboard:
+streamlit>=1.28.0      # Interactive web dashboard
+plotly>=5.17.0         # Interactive charts and graphs
+matplotlib>=3.7.0      # Additional plotting capabilities
+reportlab>=4.0.0       # PDF report generation
 
 # Development Dependencies (optional)
 # ===================================
