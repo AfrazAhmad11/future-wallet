@@ -1,9 +1,9 @@
 # Future Wallet 💰
 
-[![Tests](https://img.shields.io/badge/tests-25%2F25%20passing-brightgreen)](https://github.com/YOUR_USERNAME/future-wallet)
+[![Tests](https://img.shields.io/badge/tests-25%2F25%20passing-brightgreen)](https://github.com/AfrazAhmad11/future-wallet)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![DATAFEST'26](https://img.shields.io/badge/DATAFEST-2026-green.svg)](https://github.com/YOUR_USERNAME/future-wallet)
+[![DATAFEST'26](https://img.shields.io/badge/DATAFEST-2026-green.svg)](https://github.com/AfrazAhmad11/future-wallet)
 
 **A deterministic financial simulation engine for DATAFEST'26**
 
@@ -17,15 +17,15 @@ Simulate personal finances with bit-exact determinism, advanced features includi
 
 ```bash
 # Option 1: From source (recommended for development)
-git clone https://github.com/YOUR_USERNAME/future-wallet.git
+git clone https://github.com/AfrazAhmad11/future-wallet.git
 cd future-wallet
 pip install -e .
 
 # Option 2: From GitHub
-pip install git+https://github.com/YOUR_USERNAME/future-wallet.git
+pip install git+https://github.com/AfrazAhmad11/future-wallet.git
 
 # Option 3: No installation (uses standard library only)
-git clone https://github.com/YOUR_USERNAME/future-wallet.git
+git clone https://github.com/AfrazAhmad11/future-wallet.git
 cd future-wallet
 python main.py run
 ```
@@ -327,7 +327,7 @@ pip install -e ".[dev]"  # With dev dependencies
 ### From GitHub
 
 ```bash
-pip install git+https://github.com/YOUR_USERNAME/future-wallet.git
+pip install git+https://github.com/AfrazAhmad11/future-wallet.git
 ```
 
 ### Verify Installation
@@ -492,11 +492,11 @@ Built for DATAFEST'26 with focus on:
 - 📖 [Full Documentation](README_PHASE2.md)
 - 🚀 [Quick Start Guide](QUICKSTART.md)
 - 📋 [File Index](INDEX.md)
-- 🐛 [Issue Tracker](https://github.com/YOUR_USERNAME/future-wallet/issues)
-- 💬 [Discussions](https://github.com/YOUR_USERNAME/future-wallet/discussions)
+- 🐛 [Issue Tracker](https://github.com/AfrazAhmad11/future-wallet/issues)
+- 💬 [Discussions](https://github.com/AfrazAhmad11/future-wallet/discussions)
 
 ---
 
 **Made with ❤️ for DATAFEST'26**
 
-[⭐ Star this repo](https://github.com/YOUR_USERNAME/future-wallet) | [🐛 Report Bug](https://github.com/YOUR_USERNAME/future-wallet/issues) | [💡 Request Feature](https://github.com/YOUR_USERNAME/future-wallet/issues)
+[⭐ Star this repo](https://github.com/AfrazAhmad11/future-wallet) | [🐛 Report Bug](https://github.com/AfrazAhmad11/future-wallet/issues) | [💡 Request Feature](https://github.com/AfrazAhmad11/future-wallet/issues)
