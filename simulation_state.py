@@ -231,13 +231,13 @@ class CreditScore:
     def from_dict(cls, data: Dict[str, Any]) -> "CreditScore":
         """Deserialize credit score from dictionary."""
         credit = cls()
-        credit.score = Decimal(data["score"])
+        credit.score = Decimal(data.get("score", "700"))
         credit.min_score = Decimal(data.get("min_score", "300"))
         credit.max_score = Decimal(data.get("max_score", "850"))
-        credit.payment_history = data["payment_history"]
-        credit.utilization_rate = Decimal(data["utilization_rate"])
-        credit.missed_payments = data["missed_payments"]
-        credit.on_time_payments = data["on_time_payments"]
+        credit.payment_history = data.get("payment_history", [])
+        credit.utilization_rate = Decimal(data.get("utilization_rate", "0"))
+        credit.missed_payments = data.get("missed_payments", 0)
+        credit.on_time_payments = data.get("on_time_payments", 0)
         return credit
 
 

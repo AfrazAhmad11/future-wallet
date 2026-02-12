@@ -1,7 +1,9 @@
-# Future Wallet - Phase 1 Requirements
+# Future Wallet - Requirements
 # Python 3.10+ required
 
-# No external dependencies for core engine
+# Runtime Dependencies
+# ====================
+# No external dependencies!
 # All functionality uses Python standard library:
 # - decimal (for precise financial calculations)
 # - dataclasses (for structured data)
@@ -12,7 +14,24 @@
 # - enum (for constants)
 # - copy (for deep copying)
 
-# Optional: For future phases or enhanced functionality
-# numpy>=1.24.0  # For advanced numerical operations
-# pandas>=2.0.0  # For data analysis and time series
-# pytest>=7.4.0  # For unit testing
+# Development Dependencies (optional)
+# ===================================
+# Install with: pip install future-wallet[dev]
+# Or manually: pip install -r requirements-dev.txt
+#
+# pytest>=7.4.0          # Unit testing framework
+# pytest-cov>=4.1.0      # Code coverage reports
+# mypy>=1.5.0            # Static type checking
+# black>=23.7.0          # Code formatting
+# flake8>=6.1.0          # Linting
+
+# Installation
+# ============
+# From source:
+#   pip install -e .
+#
+# With dev dependencies:
+#   pip install -e ".[dev]"
+#
+# From GitHub:
+#   pip install git+https://github.com/YOUR_USERNAME/future-wallet.git

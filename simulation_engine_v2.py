@@ -12,6 +12,7 @@ from copy import deepcopy
 
 from simulation_state import SimulationState, Asset, AssetType
 from dag_resolver import DAGResolver, DAGNode, NodeType
+from environmental_engine import EnvironmentalEngine, GlobalMultiplier, WorldEvent
 
 
 class EventType(Enum):
@@ -118,7 +119,8 @@ class SimulationEngine:
         seed: int,
         inputs: SimulationInputs,
         horizon_days: int,
-        base_currency: str = "USD"
+        base_currency: str = "USD",
+        enable_environmental_events: bool = False
     ) -> None:
         """
         Initialize simulation engine.
@@ -128,11 +130,13 @@ class SimulationEngine:
             inputs: Structured simulation inputs
             horizon_days: Number of days to simulate
             base_currency: Base currency for calculations
+            enable_environmental_events: Enable Phase 3 world events
         """
         self.seed = seed
         self.horizon_days = horizon_days
         self.inputs = inputs
         self.base_currency = base_currency
+        self.enable_environmental_events = enable_environmental_events
         
         # Initialize random with seed for deterministic behavior
         self.rng = random.Random(seed)
@@ -145,6 +149,9 @@ class SimulationEngine:
             start_day=0,
             base_currency=base_currency
         )
+        
+        # Phase 3: Environmental engine
+        self.environmental_engine = EnvironmentalEngine(seed=seed) if enable_environmental_events else None
         
         # History tracking
         self.event_history: List[FinancialEvent] = []
@@ -325,11 +332,16 @@ class SimulationEngine:
         return dag
     
     def _process_income(self, event: FinancialEvent) -> None:
-        """Process income event with currency conversion."""
+        """Process income event with currency conversion and global multipliers."""
         # Convert to base currency if needed
         amount_in_base = self.state.exchange_rate_manager.convert(
             event.amount, event.currency, self.base_currency
         )
+        
+        # Apply global multiplier (Phase 3)
+        if self.environmental_engine:
+            multipliers = self.environmental_engine.get_current_multipliers()
+            amount_in_base = multipliers.apply_to_income(amount_in_base)
         
         # Add to balance
         self.state.update_balance(self.base_currency, amount_in_base, operation="add")
@@ -346,11 +358,16 @@ class SimulationEngine:
         pass  # Taxes handled in income processing for transaction-time taxation
     
     def _process_expense(self, event: FinancialEvent) -> None:
-        """Process expense event."""
+        """Process expense event with global multipliers."""
         # Convert to base currency if needed
         amount_in_base = self.state.exchange_rate_manager.convert(
             event.amount, event.currency, self.base_currency
         )
+        
+        # Apply global multiplier (Phase 3)
+        if self.environmental_engine:
+            multipliers = self.environmental_engine.get_current_multipliers()
+            amount_in_base = multipliers.apply_to_expense(amount_in_base)
         
         self.state.update_balance(self.base_currency, -amount_in_base, operation="add")
     
@@ -415,6 +432,10 @@ class SimulationEngine:
         Returns:
             Net change in net worth for the day
         """
+        # Phase 3: Update environmental state
+        if self.environmental_engine:
+            self.environmental_engine.update_multipliers(day)
+        
         # Record net worth before day
         net_worth_before = self.state.get_total_net_worth()
         
@@ -523,7 +544,7 @@ class SimulationEngine:
     
     def get_daily_summary(self) -> Dict[str, Any]:
         """Get summary of current day's state."""
-        return {
+        summary = {
             "day": self.state.current_day,
             "balances": {k: str(v) for k, v in self.state.balances.items()},
             "net_worth": str(self.state.get_total_net_worth()),
@@ -535,3 +556,9 @@ class SimulationEngine:
             "taxes_paid": str(self.state.taxes_paid),
             "liquidations": len(self.state.liquidation_history)
         }
+        
+        # Add environmental info if Phase 3 enabled
+        if self.environmental_engine:
+            summary["environmental"] = self.environmental_engine.get_event_summary(self.state.current_day)
+        
+        return summary

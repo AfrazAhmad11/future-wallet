@@ -1,0 +1,39 @@
+# Include documentation
+include README.md
+include README_PHASE2.md
+include QUICKSTART.md
+include INDEX.md
+include PHASE2_SUMMARY.md
+include CONTRIBUTING.md
+include LICENSE
+include setup_github.md
+
+# Include configuration files
+include requirements.txt
+include requirements-dev.txt
+include example_config.json
+include pyproject.toml
+
+# Include scripts
+include push_to_github.ps1
+
+# Exclude development files
+exclude commit_message.txt
+exclude .gitignore
+
+# Exclude output files
+global-exclude *.log
+global-exclude *.txt
+global-exclude simulation_results.json
+global-exclude phase2_*.json
+global-exclude phase2_*.log
+
+# Exclude compiled Python files
+global-exclude *.pyc
+global-exclude *.pyo
+global-exclude __pycache__
+
+# Exclude git and IDE files
+global-exclude .git*
+global-exclude .vscode
+global-exclude .idea
