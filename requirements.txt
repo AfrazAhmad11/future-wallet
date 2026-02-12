@@ -1,0 +1,18 @@
+# Future Wallet - Phase 1 Requirements
+# Python 3.10+ required
+
+# No external dependencies for core engine
+# All functionality uses Python standard library:
+# - decimal (for precise financial calculations)
+# - dataclasses (for structured data)
+# - typing (for type hints)
+# - json (for serialization)
+# - logging (for debugging)
+# - random (for deterministic randomness)
+# - enum (for constants)
+# - copy (for deep copying)
+
+# Optional: For future phases or enhanced functionality
+# numpy>=1.24.0  # For advanced numerical operations
+# pandas>=2.0.0  # For data analysis and time series
+# pytest>=7.4.0  # For unit testing

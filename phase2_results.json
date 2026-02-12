@@ -1,0 +1,3125 @@
+{
+  "simulation_config": {
+    "seed": 42,
+    "horizon_days": 180,
+    "initial_balance": "15000.00",
+    "initial_assets_count": 3
+  },
+  "final_state": {
+    "balance": "53749.5000000",
+    "net_worth": "313749.5000000",
+    "assets_count": 3
+  },
+  "tax_summary": {
+    "annual_income": "47000.00",
+    "annual_realized_gains": "0",
+    "annual_unrealized_gains": "0",
+    "total_tax_paid": "4720.0000",
+    "effective_tax_rate": "0.1004255319148936170212765957"
+  },
+  "credit_score": {
+    "final_score": "850",
+    "rating": "Excellent",
+    "trend": "Stable"
+  },
+  "vibe_state": {
+    "final_vibe_score": "57.62743924691513452611079858",
+    "pet_state": "content",
+    "component_scores": {
+      "shock_clustering_raw": "0",
+      "liquidity_ratio": "0.2031859811728783631527699646",
+      "recovery_slope": "30.0000000",
+      "shock_score": "100",
+      "liquidity_score": "20.31859811728783631527699646",
+      "recovery_score": "65.0000000",
+      "vibe_score": "57.62743924691513452611079858"
+    }
+  },
+  "dag_summary": {
+    "total_days_executed": 181,
+    "total_yield": "1719.5000000",
+    "total_income": "47000.00",
+    "total_tax": "4720.0000",
+    "total_liabilities": "5250.00",
+    "total_liquidations": "0",
+    "execution_history": [
+      {
+        "day": 0,
+        "yield_generated": "9.5000000",
+        "income_realized": "6000.00",
+        "tax_liability": "600.0000",
+        "liability_payments": "750.00",
+        "liquidation_amount": "0",
+        "final_balance_change": "4659.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 6000.00 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 600.0000",
+          "LIABILITY_PAYMENTS": "Paid 750.00 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 4659.5000000"
+        }
+      },
+      {
+        "day": 1,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 2,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 3,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 4,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 5,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 6,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 7,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 8,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 9,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 10,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 11,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 12,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 13,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 14,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 15,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 16,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 17,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 18,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 19,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 20,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 21,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 22,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 23,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 24,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 25,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 26,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 27,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 28,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 29,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 30,
+        "yield_generated": "9.5000000",
+        "income_realized": "6000.00",
+        "tax_liability": "600.0000",
+        "liability_payments": "750.00",
+        "liquidation_amount": "0",
+        "final_balance_change": "4659.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 6000.00 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 600.0000",
+          "LIABILITY_PAYMENTS": "Paid 750.00 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 4659.5000000"
+        }
+      },
+      {
+        "day": 31,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 32,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 33,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 34,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 35,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 36,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 37,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 38,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 39,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 40,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 41,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 42,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 43,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 44,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 45,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 46,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 47,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 48,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 49,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 50,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 51,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 52,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 53,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 54,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 55,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 56,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 57,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 58,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 59,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 60,
+        "yield_generated": "9.5000000",
+        "income_realized": "6000.00",
+        "tax_liability": "600.0000",
+        "liability_payments": "750.00",
+        "liquidation_amount": "0",
+        "final_balance_change": "4659.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 6000.00 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 600.0000",
+          "LIABILITY_PAYMENTS": "Paid 750.00 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 4659.5000000"
+        }
+      },
+      {
+        "day": 61,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 62,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 63,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 64,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 65,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 66,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 67,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 68,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 69,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 70,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 71,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 72,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 73,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 74,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 75,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 76,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 77,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 78,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 79,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 80,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 81,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 82,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 83,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 84,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 85,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 86,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 87,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 88,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 89,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 90,
+        "yield_generated": "9.5000000",
+        "income_realized": "6000.00",
+        "tax_liability": "600.0000",
+        "liability_payments": "750.00",
+        "liquidation_amount": "0",
+        "final_balance_change": "4659.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 6000.00 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 600.0000",
+          "LIABILITY_PAYMENTS": "Paid 750.00 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 4659.5000000"
+        }
+      },
+      {
+        "day": 91,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 92,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 93,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 94,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 95,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 96,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 97,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 98,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 99,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 100,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 101,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 102,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 103,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 104,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 105,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 106,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 107,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 108,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 109,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 110,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 111,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 112,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 113,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 114,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 115,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 116,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 117,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 118,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 119,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 120,
+        "yield_generated": "9.5000000",
+        "income_realized": "11000.00",
+        "tax_liability": "1120.0000",
+        "liability_payments": "750.00",
+        "liquidation_amount": "0",
+        "final_balance_change": "9139.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 11000.00 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 1120.0000",
+          "LIABILITY_PAYMENTS": "Paid 750.00 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9139.5000000"
+        }
+      },
+      {
+        "day": 121,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 122,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 123,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 124,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 125,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 126,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 127,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 128,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 129,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 130,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 131,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 132,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 133,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 134,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 135,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 136,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 137,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 138,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 139,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 140,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 141,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 142,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 143,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 144,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 145,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 146,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 147,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 148,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 149,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 150,
+        "yield_generated": "9.5000000",
+        "income_realized": "6000.00",
+        "tax_liability": "600.0000",
+        "liability_payments": "750.00",
+        "liquidation_amount": "0",
+        "final_balance_change": "4659.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 6000.00 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 600.0000",
+          "LIABILITY_PAYMENTS": "Paid 750.00 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 4659.5000000"
+        }
+      },
+      {
+        "day": 151,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 152,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 153,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 154,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 155,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 156,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 157,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 158,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 159,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 160,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 161,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 162,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 163,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 164,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 165,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 166,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 167,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 168,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 169,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 170,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 171,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 172,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 173,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 174,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 175,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 176,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 177,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 178,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 179,
+        "yield_generated": "9.5000000",
+        "income_realized": "0",
+        "tax_liability": "0",
+        "liability_payments": "0",
+        "liquidation_amount": "0",
+        "final_balance_change": "9.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 0 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 0",
+          "LIABILITY_PAYMENTS": "Paid 0 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 9.5000000"
+        }
+      },
+      {
+        "day": 180,
+        "yield_generated": "9.5000000",
+        "income_realized": "6000.00",
+        "tax_liability": "600.0000",
+        "liability_payments": "750.00",
+        "liquidation_amount": "0",
+        "final_balance_change": "4659.5000000",
+        "stage_logs": {
+          "YIELD_GENERATION": "Generated 9.5000000 in yields",
+          "INCOME_REALIZATION": "Realized 6000.00 in income",
+          "TAX_LIABILITY_CALCULATION": "Tax liability: 600.0000",
+          "LIABILITY_PAYMENTS": "Paid 750.00 in liabilities",
+          "AUTOMATED_LIQUIDATION": "No liquidation needed",
+          "FINAL_BALANCE_UPDATE": "Net change: 4659.5000000"
+        }
+      }
+    ]
+  }
+}
